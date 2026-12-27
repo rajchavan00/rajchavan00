@@ -1,46 +1,29 @@
-<h1 align="center">Hi, I'm Raj 👋</h1>
+# Raj Chavan
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E75B6&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+decisions;Pandas+by+day%2C+dreams+of+AGI+by+night;Currently+training+models+to+catch+bots;Powered+by+Python%2C+caffeine%2C+and+curiosity" alt="Typing SVG" />
-</p>
+**Data Analyst · Pune, India · B.E. 2026**  
+[LinkedIn](https://www.linkedin.com/in/raj-chavan-090189317/) · [Email](mailto:chavanraj2015@gmail.com) · [All repositories](https://github.com/rajchavan00?tab=repositories)
 
-### 🧠 About Me
+I build retail dashboards in **Power BI** and test predictive models in **Python**. I like digging into the details behind a headline figure. Which stores drove sales? Which cases did a model miss?
 
-I'm a Computer Engineering student in Pune who fell in love with the moment a messy spreadsheet turns into a clear insight. I spend my days wrangling data, training models, and occasionally arguing with a dataset until it tells the truth.
+## Power BI dashboards
 
-- 🔍 Right now, I'm teaching machines to spot **fake profiles and bot accounts** on social media — basically a digital lie detector.
-- 📊 I recently dug through a 500-row financial dataset for an industry analytics program and found out the "predictive" signal everyone wanted... wasn't really there. Told them anyway. Honesty over hype.
-- 🏏 I once built a model that predicts IPL match winners *live*, ball by ball — because what's data science without a little cricket chaos?
-- 📝 Co-writing a research paper comparing five ML algorithms for bot detection, headed for journal submission.
-- 🛠️ My toolkit: Python, SQL, Power BI, and a healthy obsession with clean, well-labeled charts.
+| [Blinkit · Grocery sales](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) | [Mobile sales · Handsets and payments](https://github.com/rajchavan00/Moblie_Sales) |
+| --- | --- |
+| [![Blinkit dashboard with sales by outlet type, location and size](https://raw.githubusercontent.com/rajchavan00/Blinkit-Dashboard-Power-bi-/refs/heads/main/Blinkit-Dashboard.png)](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) | [![Mobile dashboard with monthly units sold, city map and payment mix](https://raw.githubusercontent.com/rajchavan00/Moblie_Sales/refs/heads/main/Mobile%20Sales/MS_Dashboard.png)](https://github.com/rajchavan00/Moblie_Sales) |
+| **Which store format led sales?** Supermarket Type 1 accounted for about **66%** of sales in the sample, with 787.55K out of 1.20M. | **How much did monthly volume vary?** July led with **1,700 units**, 249 more than February. The report lets you compare brands, models and payment methods. |
 
-> "In God we trust. Everyone else needs to bring data." — and I'm the one who checks if that data actually holds up.
+## Machine learning
 
-### ⚙️ What I'm Building With
+**[Credit risk prediction](https://github.com/rajchavan00/Credit-Risk-Prediction)**  
+After I removed incomplete records, 522 of the original 1,000 remained. Random Forest and XGBoost each classified **70 of 105** test cases correctly. Always predicting the most common class would have classified 59 correctly. [See the notebook](https://github.com/rajchavan00/Credit-Risk-Prediction/blob/main/File.ipynb).
 
-<p align="left">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/sql-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+**[Fake account detection](https://github.com/rajchavan00/Final_Year_Project)**  
+My final-year team built a Flask app that uses engagement rates, follower ratios and posting patterns to flag potentially fake Instagram accounts. A key concern is how often the classifier flags a genuine user.
 
-### 📈 GitHub Stats
+## How I work
 
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=rajchavan00&show_icons=true&theme=default&hide_border=true" />
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=rajchavan00&hide_border=true" />
-</p>
+In an industry analytics project, I tested whether 500 financial records supported a prediction. I couldn’t find a reliable signal in that sample, so that’s what I reported.
 
-### 🔗 Find Me Elsewhere
+**Tools** · SQL · Power Query · DAX · pandas · NumPy · scikit-learn · Jupyter · Git
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/raj-chavan-090189317/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:chavanraj2015@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-<p align="center"><i>Currently debugging a model, a dataset, or my own assumptions — usually all three.</i></p>
+Outside analytics, I built a [Rock Paper Scissors game](https://github.com/rajchavan00/Rock-Paper-Scissors) that looks for patterns in your moves. I’ve also built an IPL model that updates its prediction after every delivery.
