@@ -34,9 +34,15 @@ July sold **17.2%** more units overall. But the dataset includes **93 July days*
 ## More projects
 
 - **Credit risk.** Random Forest and XGBoost each classified 70 of 105 test cases correctly. The interesting difference was which cases they missed. [Compare the models](https://github.com/rajchavan00/Credit-Risk-Prediction#results)
-- **Fake account detection.** My final-year team built a Flask app that examines engagement, posting patterns and follower ratios. We wanted to understand when a genuine account might look automated. [Explore the project](https://github.com/rajchavan00/Final_Year_Project)
+- **Account classification.** My [final-year team project](https://github.com/rajchavan00/Final_Year_Project) explores which genuine profiles a classifier might flag by mistake.
 - **Rock Paper Scissors.** I built a browser opponent that looks for patterns in your moves. What happens if you always play rock after a loss? [See how the game works](https://github.com/rajchavan00/Rock-Paper-Scissors)
 
-One finding I’m proud of came from a 500-record financial analysis. I couldn’t find a reliable predictive signal in that sample, and that’s what I reported.
+## Study notes and experiments
+
+| Area | Explore |
+| --- | --- |
+| Algorithms | [LeetCode by pattern](https://github.com/rajchavan00/LeetCode#practice-by-pattern) · [Python exercises](https://github.com/rajchavan00/Daily_Python_pratice) |
+| Machine learning | [Study plan](https://github.com/rajchavan00/Machine_Learning#roadmap) · [SMS filtering](https://github.com/rajchavan00/Spam_Detection) · [Housing regression](https://github.com/rajchavan00/Boston_House_Prediction) |
+| Systems | [OpenMP and CUDA labs](https://github.com/rajchavan00/LP-V) |
 
 **Tools I use** · SQL · Power BI · Power Query · DAX · Python · pandas · scikit-learn · PyTorch
