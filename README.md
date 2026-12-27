@@ -3,14 +3,18 @@
 **Data Analyst · Pune, India · B.E. 2026**  
 [LinkedIn](https://www.linkedin.com/in/raj-chavan-090189317/) · [Email](mailto:chavanraj2015@gmail.com) · [All repositories](https://github.com/rajchavan00?tab=repositories)
 
-I build retail dashboards in **Power BI** and test predictive models in **Python**. I like digging into the details behind a headline figure. Which stores drove sales? Which cases did a model miss?
+I use **SQL, Python and Power BI** to study retail sales and evaluate machine learning models.
+
+**Was February the slowest month for mobile sales?** In a sample of 3,835 transactions, February ranked last by total units but ninth by units sold per day. September had the lowest daily rate.
+
+[Explore the analysis](https://github.com/rajchavan00/Moblie_Sales) · [Read the SQL](https://github.com/rajchavan00/Moblie_Sales/blob/main/sales.sql) · [See the tests](https://github.com/rajchavan00/Moblie_Sales/blob/main/test_sales.py)
 
 ## Power BI dashboards
 
 | [Blinkit · Grocery sales](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) | [Mobile sales · Handsets and payments](https://github.com/rajchavan00/Moblie_Sales) |
 | --- | --- |
 | [![Blinkit dashboard with sales by outlet type, location and size](https://raw.githubusercontent.com/rajchavan00/Blinkit-Dashboard-Power-bi-/refs/heads/main/Blinkit-Dashboard.png)](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) | [![Mobile dashboard with monthly units sold, city map and payment mix](https://raw.githubusercontent.com/rajchavan00/Moblie_Sales/refs/heads/main/Mobile%20Sales/MS_Dashboard.png)](https://github.com/rajchavan00/Moblie_Sales) |
-| **Which store format led sales?** Supermarket Type 1 accounted for about **66%** of sales in the sample, with 787.55K out of 1.20M. | **How much did monthly volume vary?** July led with **1,700 units**, 249 more than February. The report lets you compare brands, models and payment methods. |
+| **Which format led sales?** Supermarket Type 1 accounted for about **66%** of sales and 65% of item records. Type 2 had the highest average sale per record. | **How much busier was July?** Sales volume was **17.2%** higher than in February. After adjusting for the number of days, the gap fell to **7.1%**. |
 
 ## Machine learning
 
@@ -24,6 +28,6 @@ My final-year team built a Flask app that uses engagement rates, follower ratios
 
 In an industry analytics project, I tested whether 500 financial records supported a prediction. I couldn’t find a reliable signal in that sample, so that’s what I reported.
 
-**Tools** · SQL · Power Query · DAX · pandas · NumPy · scikit-learn · Jupyter · Git
+**Tools** · SQLite · Power Query · DAX · pandas · NumPy · scikit-learn · Jupyter · Git
 
 Outside analytics, I built a [Rock Paper Scissors game](https://github.com/rajchavan00/Rock-Paper-Scissors) that looks for patterns in your moves. I’ve also built an IPL model that updates its prediction after every delivery.
