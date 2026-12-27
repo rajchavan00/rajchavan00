@@ -1,33 +1,42 @@
 # Raj Chavan
 
 **Data Analyst · Pune, India · B.E. 2026**  
-[LinkedIn](https://www.linkedin.com/in/raj-chavan-090189317/) · [Email](mailto:chavanraj2015@gmail.com) · [All repositories](https://github.com/rajchavan00?tab=repositories)
+I use SQL, Python and Power BI to answer questions about data. Two of my favourites involve a heartbeat and a month that looked unusually slow.
 
-I use **SQL, Python and Power BI** to study retail sales and evaluate machine learning models.
+[LinkedIn](https://www.linkedin.com/in/raj-chavan-090189317/) · [Email](mailto:chavanraj2015@gmail.com) · [Browse my repositories](https://github.com/rajchavan00?tab=repositories)
 
-**Was February the slowest month for mobile sales?** In a sample of 3,835 transactions, February ranked last by total units but ninth by units sold per day. September had the lowest daily rate.
+[![One beat, two predictions. Open the ECG playground to test this synthetic waveform.](assets/heartbeat-preview.svg)](https://rajchavan00.github.io/ECG-Heartbeat-Classification/#playground)
 
-[Explore the analysis](https://github.com/rajchavan00/Moblie_Sales) · [Read the SQL](https://github.com/rajchavan00/Moblie_Sales/blob/main/sales.sql) · [See the tests](https://github.com/rajchavan00/Moblie_Sales/blob/main/test_sales.py)
+**Will two models give the same beat the same label?** Choose **MIT-BIH** and **Narrow peak** in the playground. Compare the **1D CNN** with **Logistic regression** and watch which class gets the tallest bar. Then try **Broad peak**. The waveform and scores update in your browser.
 
-## Power BI dashboards
+**[Test a heartbeat →](https://rajchavan00.github.io/ECG-Heartbeat-Classification/#playground)** · [Follow one prediction through the code](https://github.com/rajchavan00/ECG-Heartbeat-Classification#one-beat-from-input-to-prediction)
 
-| [Blinkit · Grocery sales](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) | [Mobile sales · Handsets and payments](https://github.com/rajchavan00/Moblie_Sales) |
+## Which month would you staff differently?
+
+In my mobile sales dataset, July sold **1,700 phones** and February sold **1,451**. If you used those totals to plan daily staffing, how much busier would you expect July to be?
+
+<details>
+<summary><strong>Reveal the answer from 3,835 transactions</strong></summary>
+
+July sold **17.2%** more units overall. But the dataset includes **93 July days** and **85 February days**. That works out to 18.28 versus 17.07 phones per observed day, a gap of **7.1%**. February moves from last to ninth by daily sales. September comes last.
+
+[Read the SQL](https://github.com/rajchavan00/Moblie_Sales/blob/main/sales.sql) · [See the checks against the workbook](https://github.com/rajchavan00/Moblie_Sales/blob/main/test_sales.py)
+
+</details>
+
+## Explore the dashboards
+
+| [Mobile sales](https://github.com/rajchavan00/Moblie_Sales) | [Blinkit grocery sales](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) |
 | --- | --- |
-| [![Blinkit dashboard with sales by outlet type, location and size](https://raw.githubusercontent.com/rajchavan00/Blinkit-Dashboard-Power-bi-/refs/heads/main/Blinkit-Dashboard.png)](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) | [![Mobile dashboard with monthly units sold, city map and payment mix](https://raw.githubusercontent.com/rajchavan00/Moblie_Sales/refs/heads/main/Mobile%20Sales/MS_Dashboard.png)](https://github.com/rajchavan00/Moblie_Sales) |
-| **Which format led sales?** Supermarket Type 1 accounted for about **66%** of sales and 65% of item records. Type 2 had the highest average sale per record. | **How much busier was July?** Sales volume was **17.2%** higher than in February. After adjusting for the number of days, the gap fell to **7.1%**. |
+| [![Power BI mobile sales dashboard showing monthly volumes and brand comparisons](https://raw.githubusercontent.com/rajchavan00/Moblie_Sales/refs/heads/main/Mobile%20Sales/MS_Dashboard.png)](https://github.com/rajchavan00/Moblie_Sales) | [![Power BI grocery dashboard comparing outlet types and location tiers](https://raw.githubusercontent.com/rajchavan00/Blinkit-Dashboard-Power-bi-/refs/heads/main/Blinkit-Dashboard.png)](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) |
+| Explore how sales volume changes by **month, brand and payment method**. | Supermarket Type 1 led in total sales. **Which format had the highest average sale per item record?** |
 
-## Machine learning
+## More projects
 
-**[Credit risk prediction](https://github.com/rajchavan00/Credit-Risk-Prediction)**  
-After I removed incomplete records, 522 of the original 1,000 remained. Random Forest and XGBoost each classified **70 of 105** test cases correctly. Always predicting the most common class would have classified 59 correctly. [See the notebook](https://github.com/rajchavan00/Credit-Risk-Prediction/blob/main/File.ipynb).
+- **Credit risk.** Random Forest and XGBoost each classified 70 of 105 test cases correctly. The interesting difference was which cases they missed. [Compare the models](https://github.com/rajchavan00/Credit-Risk-Prediction#results)
+- **Fake account detection.** My final-year team built a Flask app that examines engagement, posting patterns and follower ratios. We wanted to understand when a genuine account might look automated. [Explore the project](https://github.com/rajchavan00/Final_Year_Project)
+- **Rock Paper Scissors.** I built a browser opponent that looks for patterns in your moves. What happens if you always play rock after a loss? [See how the game works](https://github.com/rajchavan00/Rock-Paper-Scissors)
 
-**[Fake account detection](https://github.com/rajchavan00/Final_Year_Project)**  
-My final-year team built a Flask app that uses engagement rates, follower ratios and posting patterns to flag potentially fake Instagram accounts. A key concern is how often the classifier flags a genuine user.
+One finding I’m proud of came from a 500-record financial analysis. I couldn’t find a reliable predictive signal in that sample, and that’s what I reported.
 
-## How I work
-
-In an industry analytics project, I tested whether 500 financial records supported a prediction. I couldn’t find a reliable signal in that sample, so that’s what I reported.
-
-**Tools** · SQLite · Power Query · DAX · pandas · NumPy · scikit-learn · Jupyter · Git
-
-Outside analytics, I built a [Rock Paper Scissors game](https://github.com/rajchavan00/Rock-Paper-Scissors) that looks for patterns in your moves. I’ve also built an IPL model that updates its prediction after every delivery.
+**Tools I use** · SQL · Power BI · Power Query · DAX · Python · pandas · scikit-learn · PyTorch
