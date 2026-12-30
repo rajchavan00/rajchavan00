@@ -1,0 +1,36 @@
+name: Refresh profile activity
+on:
+  schedule:
+    - cron: '27 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, feature/profile-activity]
+    paths:
+      - scripts/activity.py
+      - .github/workflows/activity.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read GitHub's contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity.py
+      - name: Save changed activity
+        run: |
+          git add assets/activity.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh profile activity"
+          git push
