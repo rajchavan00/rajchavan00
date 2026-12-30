@@ -39,6 +39,28 @@ July sold **17.2%** more units overall. But the dataset includes **93 July days*
 
 [![Daily GitHub contributions, active days and streaks over the last 90 days](assets/activity.svg)](https://github.com/rajchavan00?tab=overview#js-contribution-activity)
 
+## Technical skills
+
+![Python, C++, R (basic), MySQL, PostgreSQL, pandas, NumPy, SciPy, scikit-learn, TensorFlow, Matplotlib, Seaborn, Plotly, Power BI, Excel, PyTorch, Flask, FastAPI, Streamlit, Docker, Git, GitHub, Jupyter Notebook, Google Colab and Postman](assets/skills.svg)
+
+<details>
+<summary>SQL, analytics, machine learning and testing methods</summary>
+
+| Area | Skills |
+| --- | --- |
+| SQL and data preparation | Joins, CTEs, window functions, ETL/ELT pipelines, data wrangling, preprocessing and validation |
+| Analysis and statistics | Exploratory data analysis, probability distributions, outlier detection, hypothesis testing and A/B testing |
+| Business intelligence | Power Query, DAX, KPI dashboards and data storytelling |
+| Supervised learning | Classification and regression with logistic regression, decision trees, random forests, SVM, KNN and naïve Bayes |
+| Ensemble methods | XGBoost, LightGBM and CatBoost |
+| Unsupervised learning | K-means, DBSCAN and PCA |
+| Model development | Feature engineering and selection, cross-validation, grid search and randomized search |
+| Evaluation | ROC AUC, precision, recall, F1, RMSE and R² |
+| AI fundamentals | Natural language processing, neural networks and deep learning |
+| Deployment and QA | REST APIs, API testing, regression testing, CI/CD basics and MLOps fundamentals |
+
+</details>
+
 ## Study notes and experiments
 
 | Area | Explore |
@@ -46,5 +68,3 @@ July sold **17.2%** more units overall. But the dataset includes **93 July days*
 | Algorithms | [LeetCode by pattern](https://github.com/rajchavan00/LeetCode#practice-by-pattern) · [Python exercises](https://github.com/rajchavan00/Daily_Python_pratice) |
 | Machine learning | [Study plan](https://github.com/rajchavan00/Machine_Learning#roadmap) · [SMS filtering](https://github.com/rajchavan00/Spam_Detection) · [Housing regression](https://github.com/rajchavan00/Boston_House_Prediction) |
 | Systems | [OpenMP and CUDA labs](https://github.com/rajchavan00/LP-V) |
-
-**Tools I use** · SQL · Power BI · Power Query · DAX · Python · pandas · scikit-learn · PyTorch
