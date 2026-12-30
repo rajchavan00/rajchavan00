@@ -37,6 +37,8 @@ July sold **17.2%** more units overall. But the dataset includes **93 July days*
 - **Account classification.** My [final-year team project](https://github.com/rajchavan00/Final_Year_Project) explores which genuine profiles a classifier might flag by mistake.
 - **Rock Paper Scissors.** I built a browser opponent that looks for patterns in your moves. What happens if you always play rock after a loss? [See how the game works](https://github.com/rajchavan00/Rock-Paper-Scissors)
 
+[![Daily GitHub contributions, active days and streaks over the last 90 days](assets/activity.svg)](https://github.com/rajchavan00?tab=overview#js-contribution-activity)
+
 ## Study notes and experiments
 
 | Area | Explore |
