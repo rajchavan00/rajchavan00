@@ -4,7 +4,7 @@ I’m a data analyst based in Pune. I use **SQL, Python and Power BI** to invest
 
 [LinkedIn](https://www.linkedin.com/in/raj-chavan-090189317/) · [Machine learning notebooks](https://github.com/rajchavan00/Machine_Learning#progress) · [Team project](https://github.com/rajchavan00/Final_Year_Project)
 
-## Two everyday problems you can try in your browser
+## Everyday decisions you can try in your browser
 
 [![Payday Gap. Rent on the 3rd leaves a ₹2,000 shortfall before payday. Open the interactive cash calendar.](assets/payday-gap.svg)](https://rajchavan00.github.io/payday-gap/)
 
@@ -16,7 +16,15 @@ The sample month ends with ₹10,300, yet there’s a ₹2,000 gap before payday
 
 With six portions in the kitchen, making palak paneer first gives you two dinners. A different order and choice of recipes gives you three. The planner tries combinations, tracks what’s left and respects the day you want to use each ingredient.
 
-Both demos use editable synthetic data. They run locally in your browser.
+**Commute Buffer** · [Compare routes](https://rajchavan00.github.io/commute-buffer/) · [Method and tests](https://github.com/rajchavan00/commute-buffer)
+
+I gave two routes the same 35-minute deadline. Market was quicker on average, but Ring made it on time on 19 of 20 mornings. Market managed 16. Switch from the 95th percentile to the median to see the route choice flip.
+
+**Pack Math** · [Try a shopping list](https://rajchavan00.github.io/pack-math/) · [Dynamic programming solver](https://github.com/rajchavan00/pack-math)
+
+The kilo pack has the lowest unit price. For 650 g, buying two smaller packs cuts the checkout total from ₹149 to ₹104. I checked the solver against every possible basket in 120 small test cases.
+
+These demos run in your browser with editable synthetic data.
 
 ## What changes when you change the metric?
 
