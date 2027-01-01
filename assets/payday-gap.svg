@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title">
+<title id="title">Payday Gap. The balance falls to minus 2,000 rupees on 3 January, then closes at 10,300.</title>
+<rect width="1000" height="320" rx="22" fill="#10353b"/>
+<g font-family="Arial,sans-serif" fill="#fff">
+<text x="40" y="54" font-size="17" letter-spacing="3" fill="#90dfd1">PAYDAY GAP   /   JAN 2027</text>
+<text x="40" y="115" font-size="37" font-weight="bold">Rent on the 3rd.</text>
+<text x="40" y="161" font-size="37" font-weight="bold">Pay on the 5th.</text>
+<text x="40" y="210" font-size="21" fill="#e4eeec">What happens in between?</text>
+<rect x="40" y="239" width="212" height="48" rx="24" fill="#a2efda"/>
+<text x="64" y="270" fill="#10353b" font-weight="bold" font-size="19">Try the calendar →</text>
+<g font-size="17" fill="#cee4df">
+<text x="440" y="48">Day-end balance · INR</text>
+<path d="M440 212H950" stroke="#98b9b8" stroke-dasharray="5 6"/>
+<text x="417" y="218">0</text>
+<path d="M440 152H525V232H610V72H780V97H930V109" fill="none" stroke="#96e9d6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M525 212V232H610V212" fill="none" stroke="#ffab92" stroke-width="5"/>
+<circle cx="525" cy="232" r="6" fill="#ffab92"/>
+<text x="498" y="259" fill="#ffb89d">−2,000</text><text x="635" y="102">14,000</text><text x="862" y="142">10,300</text>
+<text x="440" y="291">1 Jan</text><text x="520" y="291">3</text><text x="605" y="291">5</text><text x="775" y="291">9</text><text x="920" y="291">12</text>
+</g></g></svg>
