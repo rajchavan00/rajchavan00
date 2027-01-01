@@ -1,70 +1,20 @@
 # Raj Chavan
 
-**Data Analyst · Pune, India · B.E. 2026**  
-I use SQL, Python and Power BI to answer questions about data. Two of my favourites involve a heartbeat and a month that looked unusually slow.
+I'm based in Pune. I use SQL, Python, and Power BI to answer questions about data. I like the part where a closer look changes the answer. February looked like the slowest month in one of my dashboards until I compared sales per day.
 
-[LinkedIn](https://www.linkedin.com/in/raj-chavan-090189317/) · [Email](mailto:chavanraj2015@gmail.com) · [Browse my repositories](https://github.com/rajchavan00?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/raj-chavan-090189317/)
 
-[![One beat, two predictions. Open the ECG playground to test this synthetic waveform.](assets/heartbeat-preview.svg)](https://rajchavan00.github.io/ECG-Heartbeat-Classification/#playground)
+## Selected projects
 
-**Will two models give the same beat the same label?** Choose **MIT-BIH** and **Narrow peak** in the playground. Compare the **1D CNN** with **Logistic regression** and watch which class gets the tallest bar. Then try **Broad peak**. The waveform and scores update in your browser.
-
-**[Test a heartbeat →](https://rajchavan00.github.io/ECG-Heartbeat-Classification/#playground)** · [Follow one prediction through the code](https://github.com/rajchavan00/ECG-Heartbeat-Classification#one-beat-from-input-to-prediction)
-
-## Which month would you staff differently?
-
-In my mobile sales dataset, July sold **1,700 phones** and February sold **1,451**. If you used those totals to plan daily staffing, how much busier would you expect July to be?
-
-<details>
-<summary><strong>Reveal the answer from 3,835 transactions</strong></summary>
-
-July sold **17.2%** more units overall. But the dataset includes **93 July days** and **85 February days**. That works out to 18.28 versus 17.07 phones per observed day, a gap of **7.1%**. February moves from last to ninth by daily sales. September comes last.
-
-[Read the SQL](https://github.com/rajchavan00/Moblie_Sales/blob/main/sales.sql) · [See the checks against the workbook](https://github.com/rajchavan00/Moblie_Sales/blob/main/test_sales.py)
-
-</details>
-
-## Explore the dashboards
-
-| [Mobile sales](https://github.com/rajchavan00/Moblie_Sales) | [Blinkit grocery sales](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) |
+| Project | What you can explore |
 | --- | --- |
-| [![Power BI mobile sales dashboard showing monthly volumes and brand comparisons](https://raw.githubusercontent.com/rajchavan00/Moblie_Sales/refs/heads/main/Mobile%20Sales/MS_Dashboard.png)](https://github.com/rajchavan00/Moblie_Sales) | [![Power BI grocery dashboard comparing outlet types and location tiers](https://raw.githubusercontent.com/rajchavan00/Blinkit-Dashboard-Power-bi-/refs/heads/main/Blinkit-Dashboard.png)](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) |
-| Explore how sales volume changes by **month, brand and payment method**. | Supermarket Type 1 led in total sales. **Which format had the highest average sale per item record?** |
+| [ECG heartbeat classification](https://github.com/rajchavan00/ECG-Heartbeat-Classification) | Try the [interactive demo](https://rajchavan00.github.io/ECG-Heartbeat-Classification/#playground) and compare what two models predict for the same synthetic beat. The project uses macro F1 to account for rare classes. |
+| [Mobile sales analysis](https://github.com/rajchavan00/Moblie_Sales) | See how ranking months by units per day changes the story in a Power BI dashboard. The SQL and reconciliation tests are included. |
+| [Blinkit grocery sales dashboard](https://github.com/rajchavan00/Blinkit-Dashboard-Power-bi-) | Compare outlet formats in Power BI and see why the leader in total sales can rank differently by average sales per item record. |
+| [Credit risk model comparison](https://github.com/rajchavan00/Credit-Risk-Prediction) | See which cases Random Forest and XGBoost missed even though they got the same number right on the test split. |
+| [Social media account classification](https://github.com/rajchavan00/Final_Year_Project) | Explore my final-year team's model experiments, including which genuine profiles the classifiers flagged in the sample. |
+| [Retail data quality checks](https://github.com/rajchavan00/retail-data-quality) | Try a Python and SQLite tool that catches duplicate IDs, invalid dates, and bad quantities before a CSV feeds a dashboard. |
 
-## More projects
+## Learning notes
 
-- **Credit risk.** Random Forest and XGBoost each classified 70 of 105 test cases correctly. The interesting difference was which cases they missed. [Compare the models](https://github.com/rajchavan00/Credit-Risk-Prediction#results)
-- **Account classification.** My [final-year team project](https://github.com/rajchavan00/Final_Year_Project) explores which genuine profiles a classifier might flag by mistake.
-- **Rock Paper Scissors.** I built a browser opponent that looks for patterns in your moves. What happens if you always play rock after a loss? [See how the game works](https://github.com/rajchavan00/Rock-Paper-Scissors)
-
-[![Daily GitHub contributions, active days and streaks over the last 90 days](assets/activity.svg)](https://github.com/rajchavan00?tab=overview#js-contribution-activity)
-
-## Technical skills
-
-![Python, C++, R (basic), MySQL, PostgreSQL, pandas, NumPy, SciPy, scikit-learn, TensorFlow, Matplotlib, Seaborn, Plotly, Power BI, Excel, PyTorch, Flask, FastAPI, Streamlit, Docker, Git, GitHub, Jupyter Notebook, Google Colab and Postman](assets/skills.svg)
-
-<details>
-<summary>SQL, analytics, machine learning and testing methods</summary>
-
-| Area | Skills |
-| --- | --- |
-| SQL and data preparation | Joins, CTEs, window functions, ETL/ELT pipelines, data wrangling, preprocessing and validation |
-| Analysis and statistics | Exploratory data analysis, probability distributions, outlier detection, hypothesis testing and A/B testing |
-| Business intelligence | Power Query, DAX, KPI dashboards and data storytelling |
-| Supervised learning | Classification and regression with logistic regression, decision trees, random forests, SVM, KNN and naïve Bayes |
-| Ensemble methods | XGBoost, LightGBM and CatBoost |
-| Unsupervised learning | K-means, DBSCAN and PCA |
-| Model development | Feature engineering and selection, cross-validation, grid search and randomized search |
-| Evaluation | ROC AUC, precision, recall, F1, RMSE and R² |
-| AI fundamentals | Natural language processing, neural networks and deep learning |
-| Deployment and QA | REST APIs, API testing, regression testing, CI/CD basics and MLOps fundamentals |
-
-</details>
-
-## Study notes and experiments
-
-| Area | Explore |
-| --- | --- |
-| Algorithms | [LeetCode by pattern](https://github.com/rajchavan00/LeetCode#practice-by-pattern) · [Python exercises](https://github.com/rajchavan00/Daily_Python_pratice) |
-| Machine learning | [Study plan](https://github.com/rajchavan00/Machine_Learning#roadmap) · [SMS filtering](https://github.com/rajchavan00/Spam_Detection) · [Housing regression](https://github.com/rajchavan00/Boston_House_Prediction) |
-| Systems | [OpenMP and CUDA labs](https://github.com/rajchavan00/LP-V) |
+I keep [machine learning notebooks](https://github.com/rajchavan00/Machine_Learning) for revision. Each completed notebook starts with a question and a baseline, then documents how the model was evaluated.
